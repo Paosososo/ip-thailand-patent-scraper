@@ -1,4 +1,4 @@
-# IP Thailand Patent Publication Scraper
+# IP Thailand Patent Publication Scraper From PAOPAO
 
 ดึงข้อมูล "ประกาศโฆษณา สิทธิบัตร/อนุสิทธิบัตร" จากเว็บไซต์กรมทรัพย์สินทางปัญญา
 (https://patentpub.ipthailand.go.th/_AppPublic/PublicDocument.aspx) แล้วบันทึกเป็นไฟล์ Excel
